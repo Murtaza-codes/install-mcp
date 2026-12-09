@@ -47,5 +47,3 @@ node register-mcp.js apply my-server @node "C:\path\to\server.mjs" mcp
 - API keys are never written by Claude: a placeholder is left for you to fill in.
 - To undo, copy the `.bak-<server>-<time>` backup over the config file while Claude Desktop is closed.
 - macOS steps are included but not yet tested.
-
-Made by Murtaza Akbari.
