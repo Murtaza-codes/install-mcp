@@ -25,6 +25,22 @@ Add `SKILL.md` to Claude as a skill, then in a chat that is linked to your compu
 - Claude desktop app on the Windows computer, linked to the chat, with Computer use turned on
 - Access to the Desktop folder (Claude asks once)
 
+## Files
+
+| File | What it is |
+|---|---|
+| `SKILL.md` | The skill itself, with both templates inside it |
+| `install-mcp-template.bat` | The Windows launcher template on its own, for reading or running by hand |
+| `register-mcp.js` | Safe Claude Desktop config editor: finds the active config file, backs it up and adds or replaces one MCP server |
+
+Using `register-mcp.js` by hand (Claude Desktop must be fully closed):
+
+```
+set KNOWN_SERVERS=drawio,openflowkit
+node register-mcp.js inspect
+node register-mcp.js apply my-server @node "C:\path\to\server.mjs" mcp
+```
+
 ## Notes
 
 - Works with the Microsoft Store build of Claude Desktop, which can keep more than one config file.
